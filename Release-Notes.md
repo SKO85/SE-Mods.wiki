@@ -5,4 +5,4 @@
 - Removed unnecessary state information showed in the terminal.
 - Modified warning sticker on block.
 - Added several block types to recognize that are included in later updates of the game and DLC's.
-- Adjusted resource requirements for the block. Should be less expensive and the block should be lighter.
+- Adjusted resource requirements for the block. Should be less expensive and the block should be lighter in weight now.
