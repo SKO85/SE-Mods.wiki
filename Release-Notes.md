@@ -1,5 +1,3 @@
-# Release Notes
-
 ## v1.3.1 - Update 11 April
 - Code changes for improved maintenance.
 - Fixed several memory-leak issues.
