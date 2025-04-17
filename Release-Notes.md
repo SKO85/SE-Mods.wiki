@@ -1,4 +1,4 @@
-## v1.3.1 - Update 11 April
+## v1.3.1 - Update 11 April 2025
 - Code changes for improved maintenance.
 - Fixed several memory-leak issues.
 - Fixed power availability and usage checks.
