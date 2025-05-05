@@ -1,3 +1,6 @@
+## v1.3.2 - Update 05 May 2025
+- Using Memory-Safe types for Terminal properties. Required to fix the Queuing Script.
+
 ## v1.3.1 - Update 11 April 2025
 - Code changes for improved maintenance.
 - Fixed several memory-leak issues.
