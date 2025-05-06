@@ -21,6 +21,7 @@
 * Check the working mode and try adjust to see if that will fix it.
 * Check if adjusting the **Help Others** option helps.
 * Check if the inventory is full or are you missing components?
+* Does the info in the terminal give you useful info that might be the issue?
 
 # What is the difference between the versions of the mod?
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is a slightly nerfed version, where the block requires more resources to build. It is therefore also heavier.
