@@ -4,7 +4,7 @@
 - Optimized search functions of welding/grinding blocks to reduce lag.
 - Fixed power consumption calculations. BnRs powered off now use 0W power. When idle, they use 50kW which draws power from your grid.
 - Included an **Auto Power Off when Idle** option to shutdown the BnR block when idle for more than 10 minutes. On servers and where many blocks are used, this will reduce lag as no tasks are performed when powered off. By default this is enabled, but you can disable if you don't want this.
-- Fixed integrity checks when welding for the option Weld to Functional Only.
+- Fixed integrity checks when welding with the option **Weld to Functional Only**.
 
 ## v1.3.2 - Update 05 May 2025
 - Using Memory-Safe types for Terminal properties. Required to fix the Queuing Script.
