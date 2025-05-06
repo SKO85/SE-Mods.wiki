@@ -10,6 +10,14 @@
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
 
+# Seems to be stuck. What can I do?
+* Is the block **powered** and **Enabled** ? :)
+* Is the Auto Pull/Push option enabled? Otherwise you will not pull or push components required to weld for example.
+* Check the modes of the block? Is it in Fly or Walking mode?
+* Check the working mode and try adjust to see if that will fix it.
+* Check if adjusting the **Help Others** option helps.
+* Check if the inventory is full or are you missing components?
+
 # What is the difference between the versions of the mod?
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is a slightly nerfed version, where the block requires more resources to build. It is therefore also heavier.
 * [Nanobot Build and Repair System - Original Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3099489876) is basically the same mod as above, but uses the same amount of resources required to build the block as in the original mod. It also contains all fixes and improvements as the other mod. Power consumption is the same. Only the build resources are different.
