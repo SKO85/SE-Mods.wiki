@@ -7,6 +7,10 @@
 6. In your mod-list, make sure the mod is placed somewhere at the end of the list so it loads as one of the last mods.
 7. If progression is enabled in your game, the BnR block needs to be researched first before you can see it. If progression is disabled, you should see in the list when you search for it like "Build and"...
 
+# I cannot find the block in the list.
+* See instructions above to ensure you have installed the mod correctly.
+* Check if progression is on and you have researched the block or not. 
+
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
 
