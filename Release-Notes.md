@@ -1,5 +1,5 @@
 ## v1.4.0 - Update 06 May 2025
-- Efficiency update where welding and grinding tasks are assigned to specific BnR when multiple are available.
+- Efficiency update where welding and grinding tasks are assigned to specific BnR when multiple are available. This is more efficient to avoid duplicate checks in the code and is faster where BnRs are used more efficiently.
 - Assigning welding tasks to specific blocks is disabled when the Help Other option is on.
 - Optimized search functions of welding/grinding blocks to reduce lag.
 - Fixed power consumption calculations. BnRs powered off now use 0W power. When idle, they use 50kW which draws power from your grid.
