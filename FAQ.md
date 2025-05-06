@@ -10,7 +10,7 @@
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
 
-# What is the difference between the different versions of the mod?
+# What is the difference between the versions of the mod?
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is nerfed version, where the block requires more resources to build. It is therefore also heavier.
 * [Nanobot Build and Repair System - Original Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3099489876) is basically the same mod as above, but uses the same number of resources to build the block as in the original mod. Further it contains all fixes and improvements as the other mod. Power consumption is the same. Only the build resources are different.
 
