@@ -15,4 +15,5 @@
 * [Nanobot Build and Repair System - Original Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3099489876) is basically the same mod as above, but uses the same number of resources to build the block as in the original mod. Further it contains all fixes and improvements as the other mod. Power consumption is the same. Only the build resources are different.
 
 # Where can I find a working version of the auto-queueing script with these mods?
-A fixed version of the original script can be found here: https://steamcommunity.com/sharedfiles/filedetails/?id=3472701905
+A fixed version of the original script can be found here: 
+[Nanobot Build and Repair System Queuing / Display / Scripting (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=3472701905)
