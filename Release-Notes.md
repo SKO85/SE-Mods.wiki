@@ -1,3 +1,7 @@
+## v1.5.1 - Update 12 May 2025
+- Fixed several issues with not welding armored blocks that are projected.
+- Fixed several property types that were used incorrectly which caused issues with the queueing script.
+
 ## v1.4.0 - Update 06 May 2025
 - Efficiency update where welding and grinding tasks are assigned to specific BnR when multiple are available. This is more efficient to avoid duplicate checks in the code and is faster where BnRs are used more efficiently.
 - Assigning welding tasks to specific blocks is disabled when the Help Other option is on.
