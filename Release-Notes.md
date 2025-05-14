@@ -1,3 +1,7 @@
+## v1.5.2 - Update 15 May 2025
+- Stability and Cleanup
+- Removed shared cache for grid-scanning. Will add another solution for this in a new update to improve performance a bit.
+
 ## v1.5.1 - Update 12 May 2025
 - Fixed several issues with not welding armored blocks that are projected.
 - Fixed several property types that were used incorrectly which caused issues with the queueing script.
