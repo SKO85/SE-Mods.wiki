@@ -4,3 +4,6 @@ To prevent abuse where BaR blocks are used as improvised grinders—such as grin
 * Movement Restriction: Grinders will no longer function against non-friendly or unowned grids while your ship is in motion. You must come to a complete stop to use them on enemy, neutral, or unowned targets.
 
 * Anti-Ram Protection: BaR blocks will not grind incoming ships if the target is moving. Once the approaching grid stops, the BaR system will recognize it as a threat and begin grinding it down.
+
+# Configuration
+You can override this setting in the ModSettings.xml file. See documentation [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
