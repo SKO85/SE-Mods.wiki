@@ -1,6 +1,8 @@
 # Location of the file (`ModSettings.xml`).
 ## Torch Server
-On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. You need to restart the server after changes are done in the config file.
+On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. 
+
+**NOTE:** You need to restart the server after changes are done in the config file.
 
 ### Example: 
 ![image](https://github.com/user-attachments/assets/e36c2816-940d-46ef-87c5-ace114343d24)
@@ -37,5 +39,5 @@ If it does not exist, create the file.
 - **AutoPowerOffOnIdleMinutes**: The interval in minutes to check for idle state of the BaR. When a BaR block is idle for this amount of minutes, it will be turned off if the option for it is enabled.
 - **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse enemy or other players grids.
 
-You need to restart the session after changes are done in the config file.
+**NOTE: **You need to restart the session after changes are done in the config file.
 
