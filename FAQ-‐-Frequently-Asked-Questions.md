@@ -30,3 +30,6 @@
 # Where can I find a working version of the auto-queueing script with these mods?
 A fixed version of the original script can be found here: 
 [Nanobot Build and Repair System Queuing / Display / Scripting (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=3472701905)
+
+# Can I change settings like range, the auto-power-off option and such?
+Yes, some of the configurable options can be modified in a config file. See the documentation for more details: [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
