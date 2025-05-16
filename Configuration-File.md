@@ -34,6 +34,7 @@ If it does not exist, create the file.
 - **Welder.WeldingMultiplier**: Multiplies the speed of the welding.
 - **Welder.GrindingMultiplier**: Multiplies the speed of the grinding.
 - **AutoPowerOffOnIdleForced**: By default forced to true, which cannot be disabled in the block. If you want this to be enabled/disabled by players, set this to `false`.
+- **AutoPowerOffOnIdleMinutes**: The interval in minutes to check for idle state of the BaR. When a BaR block is idle for this amount of minutes, it will be turned off if the option for it is enabled.
 - **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse enemy or other players grids.
 
 You need to restart the session after changes are done in the config file.
