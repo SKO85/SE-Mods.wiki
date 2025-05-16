@@ -1,3 +1,10 @@
+## v1.6.1 - Update 16 May 2025
+* Added support for configuration via file. For more details, see: [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
+* Added option to configure whether Power Off on Idle is forced. Default: `true`.
+* Added option to configure the interval for Power Off on Idle. Default: `15` minutes.
+* Added option to configure whether grinding enemy grids is allowed while in motion. Default: `false`.
+* Fixed unnecessary check in grinding behavior. Should reduce spikes a bit when having large grids on the server.
+
 ## v1.6.0 - Update 16 May 2025
 * Grinding behavior modified to handle abuse on servers. Read more about this on: [Grinding Abuse Info](https://github.com/SKO85/SE-Mods/wiki/Abuse-Handling-of-BaR-blocks#grinding-abuse)
 * Auto-Power-Off is now always enabled and will power-off the block if idle for 15 minutes. This will be later made configurable server-side if admins want to allow this for players to set or not. For now, it is forced.
