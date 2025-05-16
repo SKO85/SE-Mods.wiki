@@ -1,5 +1,6 @@
 # Grinding Abuse
-To tackle abuse where you can use the BaR blocks as grinders when being attacked by an enemy to grind their grids down or grind enemy bases/ship from your own ship, I have modified the behavior of the grinding process:
+To prevent abuse where BaR blocks are used as improvised grinders—such as grinding down enemy ships during an attack or using them to damage enemy bases while mounted on your own ship—the grinding behavior has been adjusted:
 
-* If you are in motion, you grinders will not work against non-friendly/owned grids. You need to stay still to be able to use them against enemies, neutral, unowned grids.
-* The BaR blocks will also not grind you down if you are in motion as a target and approaching their base/ship. As soon as you stop moving, the BaR will then detect you as enemy and start grinding you down.
+* Movement Restriction: Grinders will no longer function against non-friendly or unowned grids while your ship is in motion. You must come to a complete stop to use them on enemy, neutral, or unowned targets.
+
+* Anti-Ram Protection: BaR blocks will not grind incoming ships if the target is moving. Once the approaching grid stops, the BaR system will recognize it as a threat and begin grinding it down.
