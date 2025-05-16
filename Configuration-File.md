@@ -8,6 +8,8 @@ On dedicated servers with Torch, the `ModSettings.xml` file should be placed in 
 When you play offline and would like to change some settings, the `ModSettings.xml` should be located in:
 `%appdata%\SpaceEngineers\Saves\<your-save-id>\<your-world-name>\Storage\SKO-Nanobot-BuildAndRepair-System-...`
 
+If it does not exist, create the file.
+
 # Content and description of `ModSettingx.xml` configurations
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
