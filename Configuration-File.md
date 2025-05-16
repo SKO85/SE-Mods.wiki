@@ -11,7 +11,7 @@ When you play offline and would like to change some settings, the `ModSettings.x
 
 If it does not exist, create the file.
 
-# Content and description of `ModSettingx.xml` configuration
+# Content and description of `ModSettings.xml` configuration
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
 <SyncModSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
