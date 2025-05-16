@@ -1,6 +1,7 @@
 # Location of the file (`ModSettings.xml`).
 ## Torch Server
-On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`.
+On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. You need to restart the serverafter changes are done in the config file.
+
 ### Example: 
 ![image](https://github.com/user-attachments/assets/e36c2816-940d-46ef-87c5-ace114343d24)
 
@@ -34,3 +35,6 @@ If it does not exist, create the file.
 - **Welder.GrindingMultiplier**: Multiplies the speed of the grinding.
 - **AutoPowerOffOnIdleForced**: By default forced to true, which cannot be disabled in the block. If you want this to be enabled/disabled by players, set this to `false`.
 - **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse enemy or other players grids.
+
+You need to restart the session after changes are done in the config file.
+
