@@ -1,6 +1,6 @@
 # Location of the file (`ModSettings.xml`).
 ## Torch Server
-On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. You need to restart the serverafter changes are done in the config file.
+On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. You need to restart the server after changes are done in the config file.
 
 ### Example: 
 ![image](https://github.com/user-attachments/assets/e36c2816-940d-46ef-87c5-ace114343d24)
