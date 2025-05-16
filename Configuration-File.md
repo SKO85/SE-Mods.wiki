@@ -22,7 +22,7 @@ If it does not exist, create the file.
     <GrindingMultiplier>1</GrindingMultiplier>
   </Welder>
   <AutoPowerOffOnIdleForced>true</AutoPowerOffOnIdleForced>
-  <AutoPowerOffOnIdleMinutes>20</AutoPowerOffOnIdleMinutes>
+  <AutoPowerOffOnIdleMinutes>15</AutoPowerOffOnIdleMinutes>
   <AllowEnemyGrindingInMotion>false</AllowEnemyGrindingInMotion>
 </SyncModSettings>
 ```
