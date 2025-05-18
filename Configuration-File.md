@@ -50,7 +50,7 @@ On dedicated servers with Torch, the `ModSettings.xml` file should be placed in 
 - **Range**: This is the radius range used to define the range for the BaR blocks. 100 means a total of 200m (100m*2). You can increase as wanted, but be aware the higher the area of scanning, the more resources are used and more lag might get introduced. Keep at `50` or `100`.
 - **Welder.WeldingMultiplier**: Multiplies the speed of the welding.
 - **Welder.GrindingMultiplier**: Multiplies the speed of the grinding.
-- **AutoPowerOffOnIdleForced**: Indicates if the Power-off on Idle option is disabled in the terminal or not. By default forced to true, which then cannot be disabled in the terminal. If you want this to be enabled and players to choose if the BaR blocks should power off on idle, then set this option to `false`.
+- **AutoPowerOffOnIdleForced**: Indicates if the Power-off on Idle option is disabled in the terminal or not. By default forced to true, which then cannot be modified in the terminal. If you want this to be enabled and players to modify if the BaR blocks should power off on idle, then set this option to `false`.
 - **AutoPowerOffOnIdleMinutes**: The interval in minutes to check for idle state of the BaR. When a BaR block is idle for this amount of minutes, it will be turned off if the option for it is enabled. Only effective when the option is set in the terminal.
 - **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse of enemy or other players grids.
 
