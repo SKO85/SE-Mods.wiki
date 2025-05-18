@@ -22,7 +22,8 @@ When you play offline and would like to override some default mod-settings, you 
 
 > **IMPORTANT**:
 ```diff
-- You need to restart the session after changes are done in the config file for them to work. Don't forget to save your file first :)
+- You need to restart the session after changes are done in the config file for them to work. 
+- Don't forget to save your file first :)
 ```
 
 ## Torch Server - Server-Side Configuration
