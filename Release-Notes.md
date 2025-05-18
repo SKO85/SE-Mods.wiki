@@ -1,3 +1,10 @@
+## v1.6.2 - Update 18 May 2025
+* Added info on config command for creating `ModSettings.xml` - See [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
+* Fixed issue with grinding Neutral grids/blocks.
+* Modified interval for scanning grids/blocks to reduce lag (performance fixes)
+* Included several additional checks to limit number of blocks to sync (should reduce lag on servers) - Set to max 30 blocks per check now.
+* Assigning grinding/welding tasks to specific blocks to reduce sync-issues (max 30 welding/grinding tasks for now in a BaR clustered area)
+
 ## v1.6.1 - Update 16 May 2025
 * Added support for configuration via file. For more details, see: [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
 * Added option to configure whether Power Off on Idle is forced. Default: `true`.
