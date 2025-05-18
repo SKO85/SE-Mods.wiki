@@ -18,7 +18,7 @@ When you play offline and would like to override some default mod-settings, you 
 
 ![image](https://github.com/user-attachments/assets/e0e51cbb-a9dd-43a3-9d71-b2c94bfbf0cd)
 
-6. Open the file an text-editor, like Notepad++, and change the settings you want (see further bellow for details on the properties).
+6. Open the file in a text-editor, like Notepad++, and change the settings you want (see further bellow for details on the properties).
 
 ## Torch Server - Server-Side Configuration
 On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. An example file can be created from a local game or copy the one provided on this page.
