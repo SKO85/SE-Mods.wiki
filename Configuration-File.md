@@ -20,10 +20,18 @@ When you play offline and would like to override some default mod-settings, you 
 
 6. Open the file in a text-editor, like Notepad++, and change the settings you want (see further bellow for details on the properties).
 
+> **IMPORTANT**:
+```diff
+- You need to restart the session after changes are done in the config file for them to work. Don't forget to save your file first :)
+```
+
 ## Torch Server - Server-Side Configuration
 On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. An example file can be created from a local game or copy the one provided on this page.
 
-**NOTE:** You need to restart the server after changes are done in the config file.
+> **IMPORTANT**:
+```diff
+- You need to restart the server after changes are done in the config file for them to work!
+```
 
 ### Example: 
 ![image](https://github.com/user-attachments/assets/e36c2816-940d-46ef-87c5-ace114343d24)
@@ -54,5 +62,9 @@ On dedicated servers with Torch, the `ModSettings.xml` file should be placed in 
 - **AutoPowerOffOnIdleMinutes**: The interval in minutes to check for idle state of the BaR. When a BaR block is idle for this amount of minutes, it will be turned off if the option for it is enabled. Only effective when the option is set in the terminal.
 - **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse of enemy or other players grids.
 
-> **NOTE:** You need to restart the session after changes are done in the config file for them to work. Don't forget to save your file first :)
+> **IMPORTANT**:
+```diff
+- You need to restart the session after changes are done in the config file for them to work. Don't forget to save your file first :)
+```
+
 
