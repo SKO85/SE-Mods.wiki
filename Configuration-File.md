@@ -1,3 +1,7 @@
+# Note:
+> * Not all default settings can be modified for the BaR. This is by-design. I can add more settings in the future, when requested by the community and if it fits the purpose of the mod.
+> * For suggestions, use the Issues/Discussions tab on this GitHub page.
+
 # Location of the file (`ModSettings.xml`).
 ## Solo - Local Single Player Game
 When you play offline and would like to override some default mod-settings, you need to create the `ModSettings.xml` file. To do this, follow these instructions:
