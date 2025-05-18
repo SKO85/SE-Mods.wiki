@@ -1,3 +1,6 @@
+## v1.6.3 - Update 19 May 2025
+* Added `/nanobars -help` command for info and help.
+
 ## v1.6.2 - Update 18 May 2025
 * Added info on config command for creating `ModSettings.xml` - See [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
 * Fixed issue with grinding Neutral grids/blocks.
