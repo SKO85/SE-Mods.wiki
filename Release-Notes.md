@@ -1,3 +1,6 @@
+## v1.6.4 - Update 19 May 2025
+* Fixed Object-reference issues that were logged. The checks should be correct now. Happend for BaR that were set to Grind/Weld only.
+
 ## v1.6.3 - Update 19 May 2025
 * Added `/nanobars -help` command for info and help.
 
