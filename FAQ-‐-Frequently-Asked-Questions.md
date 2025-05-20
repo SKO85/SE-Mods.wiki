@@ -8,8 +8,10 @@
 7. If progression is enabled in your game, the BnR block needs to be researched first before you can see it. If progression is disabled, you should see in the list when you search for it like "Build and"...
 
 # I cannot find the block in the list.
+* Type in chat: `/nanobars -help`. If you see a window pop-up showing the help info and version of the mod, then it is installed. If not, the mod is not loaded in your game/server.
 * See instructions above to ensure you have installed the mod correctly.
-* Check if progression is on and you have researched the block or not. 
+* Check if progression is on and you have researched the block or not.
+* Block should be under categories: Large Blocks, Small Blocks and Tools.
 
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
