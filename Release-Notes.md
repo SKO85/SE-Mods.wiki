@@ -1,5 +1,5 @@
 ## v1.6.5 - Update 19 May 2025
-* Fixed issue with freezing when welding/grinding and where the BaR does not execute new tasks ater a while.
+* Fixed issue with freezing when welding/grinding and where the BaR does not execute new tasks after a while.
 
 ## v1.6.4 - Update 19 May 2025
 * Fixed Object-reference issues that were logged. The checks should be correct now. Happend for BaR that were set to Grind/Weld only.
