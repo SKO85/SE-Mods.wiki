@@ -1,3 +1,7 @@
+## v.1.6.6 - Update 20 May 2025
+* Modified grinding behavior for moving grids back to disabled for the default settings. Admins on servers can override this if needed to prevent grinding abuse on multiplayer servers. After many complains from Single Player gamers, I have decided to turn the settings around. So by default it is allowed to grind enemy/other grids when in motion.
+* Fixed a few steps where grinding might be bugged.
+
 ## v1.6.5 - Update 20 May 2025
 * Fixed issue with freezing when welding/grinding and where the BaR does not execute new tasks after a while.
 
