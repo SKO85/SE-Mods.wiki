@@ -1,4 +1,4 @@
-## v1.6.5 - Update 19 May 2025
+## v1.6.5 - Update 20 May 2025
 * Fixed issue with freezing when welding/grinding and where the BaR does not execute new tasks after a while.
 
 ## v1.6.4 - Update 19 May 2025
