@@ -6,7 +6,8 @@ To prevent abuse where BaR blocks are used as improvised grinders—such as grin
 * Anti-Ram Protection: BaR blocks will not grind incoming ships if the target is moving. Once the approaching grid stops, the BaR system will recognize it as a threat and begin grinding it down.
 
 ```diff
-- Default changed to disabled. Admins need to configure the ModSettings.xml file if they want to disable grinding grids in motion to prevent abuse. Modified back to disable because many Single Players were complaining against it :)
+- Default changed to disabled. Admins need to configure the ModSettings.xml file if they want to disable grinding grids in motion to prevent abuse. 
+- Modified back to disable because many Single Players were complaining against it :)
 ```
 
 # Configuration
