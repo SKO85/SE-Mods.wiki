@@ -6,6 +6,7 @@
 5. Start the game.
 6. In your mod-list, make sure the mod is placed somewhere at the end of the list so it loads as one of the last mods.
 7. If progression is enabled in your game, the BnR block needs to be researched first before you can see it. If progression is disabled, you should see in the list when you search for it like "Build and"...
+8. If you're using a custom configuration file `ModSettings.xml`, please check if you are not using the old version. An example config is provided at [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
 
 # I cannot find the block in the list.
 * Type in chat: `/nanobars -help`. If you see a window pop-up showing the help info and version of the mod, then it is installed. If not, the mod is not loaded in your game/server.
