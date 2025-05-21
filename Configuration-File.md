@@ -50,7 +50,7 @@ On dedicated servers with Torch, the `ModSettings.xml` file should be placed in 
   </Welder>
   <AutoPowerOffOnIdleForced>true</AutoPowerOffOnIdleForced>
   <AutoPowerOffOnIdleMinutes>15</AutoPowerOffOnIdleMinutes>
-  <AllowEnemyGrindingInMotion>false</AllowEnemyGrindingInMotion>
+  <AllowEnemyGrindingInMotion>true</AllowEnemyGrindingInMotion>
 </SyncModSettings>
 ```
 
