@@ -1,3 +1,7 @@
+## v.1.6.8 - Update 23 May 2025
+* Fixed bug with async task-queueing that caused servers to crash in some cases.
+* Fixed control-panel custom info update.
+
 ## v.1.6.7 - Update 23 May 2025
 * Fix where BaR blocks stop working after idle time has been reached.
 
