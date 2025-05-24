@@ -1,4 +1,4 @@
-## v.1.6.8 - Update 23 May 2025
+## v.1.6.8 - Update 24 May 2025
 * Fixed bug with async task-queueing that caused servers to crash in some cases.
 * Fixed control-panel custom info update.
 
