@@ -31,6 +31,7 @@
 
 # The BaR block grinds my grid. What is wrong?
 - You've probably set a grinding color, which is the same as your build color. The BaR then things you want to grind all blocks with that color and starts doing so. Modify this in the BaR settings.
+- Another thing that could be the case is that your grid is transferred to an **enemy **or to **neutral **owner.
 
 # The BaR does not weld the target block. Why?
 - Try welding the same block manually with your hand-torch. If that does not work, something might be in the way or you're missing a DLC required for the target block.
