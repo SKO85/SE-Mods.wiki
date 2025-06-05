@@ -29,6 +29,9 @@
 * Check if the inventory is full or are you missing components?
 * Does the info in the terminal give you useful info what might be the issue?
 
+# The BaR block grinds my grid. What is wrong?
+- You've probably set a grinding color, which is the same as your build color. The BaR then things you want to grind all blocks with that color and starts doing so. Modify this in the BaR settings.
+
 # What is the difference between the versions of the mod?
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is a slightly nerfed version, where the block requires more resources to build. It is therefore also heavier.
 * [Nanobot Build and Repair System - Original Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3099489876) is basically the same mod as above, but uses the same amount of resources required to build the block as in the original mod. It also contains all fixes and improvements as the other mod. Power consumption is the same. Only the build resources are different.
