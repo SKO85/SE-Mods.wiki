@@ -42,6 +42,8 @@
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is a slightly nerfed version, where the block requires more resources to build. It is therefore also heavier.
 * [Nanobot Build and Repair System - Original Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=3099489876) is basically the same mod as above, but uses the same amount of resources required to build the block as in the original mod. It also contains all fixes and improvements as the other mod. Power consumption is the same. Only the build resources are different.
 
+I started with the first one as a modified mod for my server once. When I saw that the original mod was not being maintained by the original developer, I then created the second one with original resources for the ones who did not want to have an expensive block in their game worlds and servers. The base code of both is the same. The only difference is in the components required to build the BaR.
+
 # Where can I find a working version of the auto-queueing script with these mods?
 A fixed version of the original script can be found here: 
 [Nanobot Build and Repair System Queuing / Display / Scripting (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=3472701905)
