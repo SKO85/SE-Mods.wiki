@@ -17,6 +17,9 @@
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
 
+# Does this mod need to be used aside with the original mod?
+- No, this mod replaces the original mod. It uses the same block-type so you can simply remove the old one and add this one instead and you should remain using the BaR blocks in the same saved world.
+
 # Seems to be stuck. What can I do?
 * Is the block **powered** and **Enabled** ? :)
 * Is the Auto Pull/Push option enabled? Otherwise you will not pull or push components required to weld for example.
