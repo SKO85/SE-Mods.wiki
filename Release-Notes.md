@@ -1,3 +1,7 @@
+## v.1.6.9 - Update 11 Jun 2025 (Update 2)
+* Fixed welding to functional for some blocks not reaching that level.
+* Fixed timer issue not being shown correctly in some cases.
+
 ## v.1.6.9 - Update 11 Jun 2025
 * Fixed issue grinding enemy grids within Safe-Zones
 * Added check for welding within Safe-Zones to only allow this when a Safe-Zone has these options allowed.
