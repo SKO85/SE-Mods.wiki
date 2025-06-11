@@ -1,4 +1,4 @@
-## v.1.6.9 - Update 11 Jun 2025 (Update 2)
+## v.1.6.10 - Update 11 Jun 2025 (Update 2)
 * Fixed welding to functional for some blocks not reaching that level.
 * Fixed timer issue not being shown correctly in some cases.
 
