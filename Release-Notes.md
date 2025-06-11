@@ -1,3 +1,7 @@
+## v.1.6.9 - Update 11 Jun 2025
+* Fixed issue grinding enemy grids within Safe-Zones
+* Added check for welding within Safe-Zones to only allow this when a Safe-Zone has these options allowed.
+
 ## v.1.6.8 - Update 24 May 2025
 * Fixed bug with async task-queueing that caused servers to crash in some cases.
 * Fixed control-panel custom info update.
