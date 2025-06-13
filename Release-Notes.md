@@ -1,6 +1,8 @@
 ## v.1.6.11 - Update 13 Jun 2025
 * Fixed TimeSpan Interval Exceptions that are logged in some use-cases.
-* Added check for Shields Up. Now notifies in the Control Panel if they are active: "Shields Active: Grinding disabled!"
+* Added check for Shields Up. Now notifies in the Control Panel if they are active: "Shields Active: Grinding disabled!" 
+![image](https://github.com/user-attachments/assets/278bf750-bba7-4747-9e16-84200fe7b6b2)
+
 * Improved performance when checking Safe-Zone welding/grinding targets.
 
 ## v.1.6.10 - Update 11 Jun 2025 (Update 2)
