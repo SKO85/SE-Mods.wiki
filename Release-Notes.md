@@ -1,6 +1,6 @@
 ## v.1.6.11 - Update 13 Jun 2025
 * Fixed TimeSpan Interval Exceptions that are logged in some use-cases.
-* Added check for Shields Up. Now notifies in the Control Panel if they are active: "Shields Active: Grinding disabled!" 
+* Added check for Shields Up. Now notifies in the Control Panel if they are active: "Shields Active: Grinding disabled!" - Grinding with Shields Up was not allowed to avoid abuse on multiplayer servers. If you need to grind a target ship/grid, then you need to lower your Shields first. This was already the case, but for many unclear why the BaR was not grinding in those cases.
 ![image](https://github.com/user-attachments/assets/278bf750-bba7-4747-9e16-84200fe7b6b2)
 
 * Improved performance when checking Safe-Zone welding/grinding targets.
