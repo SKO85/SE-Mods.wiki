@@ -19,7 +19,7 @@ This update brings major improvements to **performance, stability, and flexibili
   * Added a **shield check** option in the configuration. Enabled by default for backward compatibility.  
 
 * **Localization**
-  * Added **Polish translation**.  
+  * Added **Polish translation** (Thanks to [S.T.A.L.K.E.R]).  
 
 
 
