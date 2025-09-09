@@ -1,3 +1,29 @@
+## v1.7.0 – 9 Sep 2025 (Major Update)
+
+This update brings major improvements to **performance, stability, and flexibility**, especially for multiplayer environments.  
+
+### Highlights
+* **Performance & Stability**
+  * Significant optimizations for multiplayer servers: less lag, smoother sim-speed, and more parallel task handling between BaR blocks.  
+  * Reduced scanning time and minimized client–server data syncing, lowering overall network load.  
+  * Fixed a critical performance issue when BaR blocks had **full inventories**.  
+  * Added caching in key areas to cut down on API calls.  
+
+* **Gameplay & Features**
+  * Idle BaR blocks can now automatically switch to other tasks (**Weld / Grind / Collect**) if the assigned job is temporarily unavailable. This prevents downtime while waiting for other BaRs to finish.  
+  * Added a cap on the number of effects in single-player sessions and reduced effect sizes for better performance.  
+  * Improved network communication using the new API.  
+
+* **Block Options**
+  * **Auto-Power-Off** is no longer forced in the block’s control terminal. You can now disable it if desired (still enabled by default on newly placed blocks).  
+  * Added a **shield check** option in the configuration. Enabled by default for backward compatibility.  
+
+* **Localization**
+  * Added **Polish translation**.  
+
+
+
+
 ## v.1.6.11 - Update 13 Jun 2025
 * Fixed TimeSpan Interval Exceptions that are logged in some use-cases.
 * Improved performance when checking Safe-Zone welding/grinding targets.
