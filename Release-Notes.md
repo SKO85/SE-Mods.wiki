@@ -1,3 +1,16 @@
+## v2.0.0 - v2.1.1 Sep 2025 (Major Update)
+* Large code-refactory based on original mod code.
+* Added option to enable checks for Safe-Zone grinding, welding and building projections. Default: enabled. Can be disabled in the ModSettings.xml config.
+* Added option to enable checks for Shields when using the Shields Mod. Default: enabled. Can be disabled in the ModSettings.xml config.
+* Stability and performance improvements.
+* Added config option to disable reputation loss when grinding other factions and NPC's. Default is enabled which results in same behavior when you manually grind any enemy or neutral faction grids.
+* Fixes for grinding-checks in Safe-Zones. Prevents grinding enemies in safe-zones you or your faction does not own. Allows grinding within own safe-zones when options are enabled in the safe-zone panel.
+* Notification in the control panel info when in Safe-Zone and when a Safe-Zone option is disabled.
+* Added caching for several heavy calls to improve overall performance and less heavy API calls in the game. Should also improve sim-speed on servers in multiplayer scenarios.
+* Temp removed Auto-Power-Off for now. A rework is planned where players can disable this option.
+* Temp removed checks for tracking moving grids.
+* Note: as cache is introduces for some heavy calls, safe-zone detection of grids going in or out can be delayed up to 10-15s.
+
 ## v1.7.0 – 9 Sep 2025 (Major Update)
 
 This update brings major improvements to **performance, stability, and flexibility**, especially for multiplayer environments.  
