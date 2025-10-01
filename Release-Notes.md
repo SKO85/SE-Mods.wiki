@@ -8,6 +8,7 @@
 * Fixed priority sorting when scanning for target blocks by type and distance.
 * Block-scan cap limit increased to 256 blocks for welding and grinding targets per BaR. If caps are reached, the scanning for new welding/grinding blocks will stop. This improves performance and reduces lag on servers.
 * Fixed resetting deformations on damaged blocks when detected.
+* Added a message in the info panel of the BaR block in the control panel to indicate an error if the mod has not been downloaded correctly on servers. In many cases, especially on Dedicated Servers, mods are sometimes not fully downloaded due to an error with Steam. The server starts with a partial mod, which can result in issues and incorrect behavior of the mod.
 
 ## v2.0.0 - v2.1.1 Sep 2025 (Major Update)
 * Large code-refactory based on original mod code.
