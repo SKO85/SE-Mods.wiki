@@ -1,3 +1,14 @@
+## v2.2.0 - Update 1 Okt 2025
+* Fixed welding projected grids when using multigrid-projection plugin.
+* Updated `/nanobars -help` command to provide only required info and links to GitHub pages: help, issues, and for discord.
+* Removed command `-cpsf` - Use `-cwsf` only to create a ModSettings.xml file locally and if you need it on a server, copy it there, modify the required settings and restart your server.
+* Fixed typo in texts 'further' to 'farther'.
+* Added mod-settings option `DeleteBotsWhenDead` to define if bots (Wolves, Spiders) should be deleted or not after their inventory is empty. This was already the case with the original mod. Default: true - to keep backwards compatible. You can override this in the ModSettings.xml file if you need this otherwise.
+* Added cache for getting blocks from grids to avoid too many unnecessary calls.
+* Fixed priority sorting when scanning for target blocks by type and distance.
+* Block-scan cap limit increased to 256 blocks for welding and grinding targets per BaR. If caps are reached, the scanning for new welding/grinding blocks will stop. This improves performance and reduces lag on servers.
+* Fixed resetting deformations on damaged blocks when detected.
+
 ## v2.0.0 - v2.1.1 Sep 2025 (Major Update)
 * Large code-refactory based on original mod code.
 * Added option to enable checks for Safe-Zone grinding, welding and building projections. Default: enabled. Can be disabled in the ModSettings.xml config.
