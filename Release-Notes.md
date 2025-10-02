@@ -1,3 +1,7 @@
+## v2.2.1 - Update 2 Okt 2025
+* Fixed issue that does not allowing grinding owned grids within Admin Safe-Zones for blocks without ownership. Safe-Zone checks now check relation between player (owner) of attacking BaR block with the target block the correct way.
+* Fixed issue showing mod initialization error in info panel after reconnect to server.
+
 ## v2.2.0 - Update 1 Okt 2025
 * Fixed welding projected grids when using multigrid-projection plugin.
 * Updated `/nanobars -help` command to provide only required info and links to GitHub pages: help, issues, and for discord.
