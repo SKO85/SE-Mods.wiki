@@ -56,3 +56,9 @@ A fixed version of the original script can be found here:
 
 # Can I change settings like range, the auto-power-off option and such?
 Yes, some of the configurable options can be modified in a config file. See the documentation for more details: [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
+
+# Where can I contact the developer?
+* Feel free to join me on Discord and ask your questions there in the Help-channel: https://discord.gg/5XkQW5tdQM
+
+# Can I donate for your work?
+* Sure you can. Use: https://www.paypal.com/paypalme/SKO85GAMING
