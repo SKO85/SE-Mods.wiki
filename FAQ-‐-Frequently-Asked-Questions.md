@@ -7,11 +7,15 @@
 6. In your mod-list, make sure the mod is placed somewhere at the end of the list so it loads as one of the last mods.
 7. If progression is enabled in your game, the BnR block needs to be researched first before you can see it. If progression is disabled, you should see in the list when you search for it like "Build and"...
 8. If you're using a custom configuration file `ModSettings.xml`, please check if you are not using the old version. An example config is provided at [Configuration File](https://github.com/SKO85/SE-Mods/wiki/Configuration-File)
+9. In some cases, Steam does not download mods correctly and could cause a partial download. In that case, try deleting the mod folder itself and reload the session to see if it downloads it completely.
+10. If you're using client and server-side plugins, like Multi-Grid-Projector it is knowns that such plugins can cause issues as in those plugins many game-API calls are being modified. This results in different behavior as in the original API calls. Try disable those plugins to see if the mod behaves as expected. If you find the issue is with a plugin, report this by creating an Issue so we can try fix it.
 
 # I cannot find the block in the list.
 * Type in chat: `/nanobars -help`. If you see a window pop-up showing the help info and version of the mod, then it is installed. If not, the mod is not loaded in your game/server.
 * See instructions above to ensure you have installed the mod correctly.
-* Check if progression is on and you have researched the block or not.
+* Check if progression-tree is enabled and if you have researched the block or not. The BaR should be in the tree close to the Welder.
+<img width="895" height="263" alt="image" src="https://github.com/user-attachments/assets/6c60ce2f-bc04-4264-9fba-c1a94efa9610" />
+
 * Block should be under categories: Large Blocks, Small Blocks and Tools.
 
 # Does this mod work with other versions?
