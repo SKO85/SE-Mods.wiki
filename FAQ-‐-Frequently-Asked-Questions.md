@@ -61,5 +61,5 @@ Yes, some of the configurable options can be modified in a config file. See the 
 * Feel free to join me on Discord and ask your questions there in the Help-channel: https://discord.gg/5XkQW5tdQM
 
 # Can I donate for your work?
-Sure you can :) If you like to donate for my work, you can use the following link:
+If you like to donate for my work, you can use the following link:
 * [Donate via PayPal](https://www.paypal.com/paypalme/SKO85GAMING)
