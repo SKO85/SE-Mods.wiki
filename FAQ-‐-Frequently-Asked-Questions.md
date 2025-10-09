@@ -13,10 +13,9 @@
 # I cannot find the block in the list.
 * Type in chat: `/nanobars -help`. If you see a window pop-up showing the help info and version of the mod, then it is installed. If not, the mod is not loaded in your game/server.
 * See instructions above to ensure you have installed the mod correctly.
+* Block should be under categories: Large Blocks, Small Blocks and Tools.
 * Check if progression-tree is enabled and if you have researched the block or not. The BaR should be in the tree close to the Welder.
 <img width="895" height="263" alt="image" src="https://github.com/user-attachments/assets/6c60ce2f-bc04-4264-9fba-c1a94efa9610" />
-
-* Block should be under categories: Large Blocks, Small Blocks and Tools.
 
 # Does this mod work with other versions?
 - No, you should not use multiple versions of this mod in your world as this will not work and can possibly break things. Use a single version of the mod.
