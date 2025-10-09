@@ -1,19 +1,20 @@
 # Note:
-> * Not all default settings can be modified for the BaR. This is by-design. I can add more settings in the future, when requested by the community and if it fits the purpose of the mod.
-> * For suggestions, use the Issues/Discussions tab on this GitHub page.
+> * For suggestions on config options, use the Issues/Discussions tab on this GitHub page.
 
 # Location of the file (`ModSettings.xml`).
 ## Solo - Local Single Player Game
 When you play offline and would like to override some default mod-settings, you need to create the `ModSettings.xml` file. To do this, follow these instructions:
 1. Go into the game and load the world you are playing as usual.
-2. When loaded, type the following command to create the configuration file: `/nanobars -cpsf` . This should create a file for you.
+2. When loaded, type the following command to create the configuration file: `/nanobars -cwsf` . This should create a file for you.
 3. You should see a chat message like this:
 
-![image](https://github.com/user-attachments/assets/0d01ba16-b3aa-45ef-9391-22fc451c956b)
+<img width="611" height="70" alt="image" src="https://github.com/user-attachments/assets/b433d5a6-2311-49d5-a679-0d1634574ce5" />
 
-4. Depending on the mod-version you use the path of the folder should be something like (see chat message in game):
-> - `C:\Users\[USERNAME]\AppData\Roaming\SpaceEngineers\Storage\SKO-Nanobot-BuildAndRepair-System_SKO-Nanobot-BuildAndRepair-System` 
-> - `C:\Users\[USERNAME]\AppData\Roaming\SpaceEngineers\Storage\SKO-Nanobot-BuildAndRepair-System-Original_SKO-Nanobot-BuildAndRepair-System`
+
+4. Depending on the mod-version you use the path of the folder should be something like:
+
+> - `C:\Users\[USERNAME]\AppData\Roaming\SpaceEngineers\Saves\[######]\MyWorldName\Storage\SKO-Nanobot-BuildAndRepair-System_SKO-Nanobot-BuildAndRepair-System` 
+> - `C:\Users\[USERNAME]\AppData\Roaming\SpaceEngineers\Saves\[######]\MyWorldName\Storage\SKO-Nanobot-BuildAndRepair-System-Original_SKO-Nanobot-BuildAndRepair-System`
 5. In the folder, you should be able to find the `ModSettings.xml` file. It should look something like this:
 
 ![image](https://github.com/user-attachments/assets/e0e51cbb-a9dd-43a3-9d71-b2c94bfbf0cd)
@@ -27,7 +28,7 @@ When you play offline and would like to override some default mod-settings, you 
 ```
 
 ## Torch Server - Server-Side Configuration
-On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `<TorchPath>\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. An example file can be created from a local game or copy the one provided on this page.
+On dedicated servers with Torch, the `ModSettings.xml` file should be placed in `[TorchPath]\Instance\Storage\<Nanobot-Mod-Folder....>\ModSettings.xml`. An example file can be created from a local game or copy the one provided on this page.
 
 > **IMPORTANT**:
 ```diff
@@ -38,29 +39,10 @@ On dedicated servers with Torch, the `ModSettings.xml` file should be placed in 
 ![image](https://github.com/user-attachments/assets/e36c2816-940d-46ef-87c5-ace114343d24)
 
 # Content and description of `ModSettings.xml` configuration
-```xml
-<?xml version="1.0" encoding="utf-16"?>
-<SyncModSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <DisableLocalization>false</DisableLocalization>
-  <LogLevel>Error</LogLevel>
-  <Range>100</Range>
-  <Welder>
-    <WeldingMultiplier>1</WeldingMultiplier>
-    <GrindingMultiplier>1</GrindingMultiplier>
-  </Welder>
-  <AutoPowerOffOnIdleForced>true</AutoPowerOffOnIdleForced>
-  <AutoPowerOffOnIdleMinutes>15</AutoPowerOffOnIdleMinutes>
-  <AllowEnemyGrindingInMotion>true</AllowEnemyGrindingInMotion>
-</SyncModSettings>
-```
+> NOTE: The content of the ModSettings.xml file is the same as the original mod with a few additions.
 
-- **DisableLocalization**: If you want to disable localization and support for different languages.
-- **LogLevel**: You can set more logging if you want. By default it is recommended to keep this on `Error`.
-- **Range**: This is the radius range used to define the range for the BaR blocks. 100 means a total of 200m (100m*2). You can increase as wanted, but be aware the higher the area of scanning, the more resources are used and more lag might get introduced. Keep at `50` or `100`.
-```diff
-- Welder.WeldingMultiplier: Multiplies the speed of the welding. (NOT USED YET! - Will be integrated in a new update soon.)
-- Welder.GrindingMultiplier: Multiplies the speed of the grinding. (NOT USED YET! - Will be integrated in a new update soon.)
-```
-- **AutoPowerOffOnIdleForced**: Indicates if the Power-off on Idle option is disabled in the terminal or not. By default forced to true, which then cannot be modified in the terminal. If you want this to be enabled and players to modify if the BaR blocks should power off on idle, then set this option to `false`.
-- **AutoPowerOffOnIdleMinutes**: The interval in minutes to check for idle state of the BaR. When a BaR block is idle for this amount of minutes, it will be turned off if the option for it is enabled. Only effective when the option is set in the terminal.
-- **AllowEnemyGrindingInMotion**: Set to `true` if you want to override the default behavior. It will then grind grids/ships that are in motion. On multiplayer servers this should be kept `false` to avoid grinding abuse of enemy or other players grids.
+Additions in the config file:
+* `SafeZoneCheckEnabled`: Indicator if the mod should do the safe-zone checks to avoid grinding/welding etc. when this is not allowed by the Safe-Zone. Default: `true`.
+* `ShieldCheckEnabled`: Indicator if the mod checks for the Shield-mod and if the grid or target blocks are protected by a shield. Default: `true`.
+* `DecreaseFactionReputationOnGrinding`: When enabled, it will reduce the reputation with the faction owning the grid you're grinding down. This is the same behavior as if you would grind by hand with the grinding-tool. If you wish to disable this behavior, set it to `false`. Default: `true`.
+* `DeleteBotsWhenDead`: When wolfs, spiders, etc die, their inventory will be looted. When the inventory is empty, the bodies will be removed by default. To modify this behavior, set the value to `false`. Default: `true`.
