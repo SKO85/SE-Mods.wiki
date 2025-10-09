@@ -62,4 +62,4 @@ Yes, some of the configurable options can be modified in a config file. See the 
 
 # Can I donate for your work?
 Sure you can :) If you like to donate for my work, you can use the following link:
-* https://www.paypal.com/paypalme/SKO85GAMING
+* [Donate via PayPal](https://www.paypal.com/paypalme/SKO85GAMING)
