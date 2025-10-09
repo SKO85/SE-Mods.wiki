@@ -1,3 +1,6 @@
+## v2.2.2 - Update 9 Okt 2025
+* Fix to avoid draining resources when welding projected blocks is not possible in some way.
+
 ## v2.2.1 - Update 2 Okt 2025
 * Fixed issue that does not allowing grinding owned grids within Admin Safe-Zones for blocks without ownership. Safe-Zone checks now check relation between player (owner) of attacking BaR block with the target block the correct way.
 * Fixed issue showing mod initialization error in info panel after reconnect to server.
