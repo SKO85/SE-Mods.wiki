@@ -31,15 +31,18 @@
 * Check if adjusting the **Help Others** option helps.
 * Check if the inventory is full or are you missing components?
 * Does the info in the terminal give you useful info what might be the issue?
+* Are you in a Safe-Zone which has not Weld/Grind/Build options enabled?
+* Do you maybe have Shields enabled and up? In that case, grinding will not work.
 
-# The BaR block grinds my grid. What is wrong?
-- You've probably set a grinding color, which is the same as your build color. The BaR then things you want to grind all blocks with that color and starts doing so. Modify this in the BaR settings.
-- Another thing that could be the case is that your grid is transferred to an **enemy **or to **neutral **owner.
+# The BaR block grinds my own grid. What is wrong?
+- You've probably set a grinding color, which is the same as your build color. The BaR then things you want to grind all blocks with that color and starts doing so. Modify this in the BaR block settings.
+- Another thing that could be the case is that your grid or blocks on the grid have been transferred to an **enemy **or to **neutral **owner.
 
 # The BaR does not weld the target block. Why?
 - Try welding the same block manually with your hand-torch. If that does not work, something might be in the way or you're missing a DLC required for the target block.
 - Check if you have the DLC required.
 - Check what is in the way. Most often a wheel gets in the way so you cannot weld it manually too. Its a game-bug and not related to the BaR. Fix: remove the thing in the way, let the BaR weld the rest, then weld the block again that was in the way manually or via BaR.
+- Do you have a client or server-side plugin enabled, like Multi-Grid-Projector? Disable it and try again. If it works, then it might be related to the plugin as it has a different behavior for welding/grinding as it patches game-API calls.
 
 # What is the difference between the versions of the mod?
 * [Nanobot Build and Repair System (Maintained)](https://steamcommunity.com/sharedfiles/filedetails/?id=2111073562) is a slightly nerfed version, where the block requires more resources to build. It is therefore also heavier.
