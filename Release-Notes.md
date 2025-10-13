@@ -1,3 +1,8 @@
+## v2.2.3 - Update 13 Okt 2025
+* Replaced all checkboxes, except Help Others, with On-Off-Swtiches to provide more room for longer texts with translations.
+* Texts and Tooltips info is wrapped to max number of characters per line to make it better readable.
+* Fixed issue for welding/grinding when grids are protected with plugins or when grids are in preview mode when doing copy-paste in creative or as an admin. Those grids will be skipped and they will not be scanned for target blocks. For example when using the `!protect` command of the ALE-PcuTransferrer plugin.
+
 ## v2.2.2 - Update 9 Okt 2025
 * Fix to avoid draining resources when welding projected blocks is not possible in some way.
 
