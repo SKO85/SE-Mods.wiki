@@ -33,6 +33,7 @@
 * Does the info in the terminal give you useful info what might be the issue?
 * Are you in a Safe-Zone which has not Weld/Grind/Build options enabled?
 * Do you maybe have Shields enabled and up? In that case, grinding will not work.
+* Are you using a server-side plugin to protect grids like the `!protect` command? Protected grids cannot be welded or grinded.
 
 # The BaR block grinds my own grid. What is wrong?
 - You've probably set a grinding color, which is the same as your build color. The BaR then things you want to grind all blocks with that color and starts doing so. Modify this in the BaR block settings.
