@@ -1,20 +1,25 @@
-## v2.2.4 - Update 14 Okt 2025
+## v2.2.5 - Update 14 Oct 2025
+* Check if grid is in preview mode (copy-paste/creative placements) and skip scanning those grids until placed in the world.
+* Check if grid value for Editable is set to false. In that case grids cannot be adjusted so Welding and Grinding is disabled for that grid.
+* Check if grid value for DestructibleBlocks is false or Immune is set to true. In any of those cases, grinding is disabled for that grid.
+
+## v2.2.4 - Update 14 Oct 2025
 * Fixed the mistaken double button and missing Janitor Grind Neutrals button.
 * Fixed German translation for 'Aktivieren' and 'Deaktiveren' to shorter to fit the button size.
 
-## v2.2.3 - Update 13 Okt 2025
+## v2.2.3 - Update 13 Oct 2025
 * Replaced all checkboxes, except Help Others, with On-Off-Swtiches to provide more room for longer texts with translations.
 * Texts and Tooltips info is wrapped to max number of characters per line to make it better readable.
 * Fixed issue for welding/grinding when grids are protected with plugins or when grids are in preview mode when doing copy-paste in creative or as an admin. Those grids will be skipped and they will not be scanned for target blocks. For example when using the `!protect` command of the ALE-PcuTransferrer plugin.
 
-## v2.2.2 - Update 9 Okt 2025
+## v2.2.2 - Update 9 Oct 2025
 * Fix to avoid draining resources when welding projected blocks is not possible in some way.
 
-## v2.2.1 - Update 2 Okt 2025
+## v2.2.1 - Update 2 Oct 2025
 * Fixed issue that does not allowing grinding owned grids within Admin Safe-Zones for blocks without ownership. Safe-Zone checks now check relation between player (owner) of attacking BaR block with the target block the correct way.
 * Fixed issue showing mod initialization error in info panel after reconnect to server.
 
-## v2.2.0 - Update 1 Okt 2025
+## v2.2.0 - Update 1 Oct 2025
 * Fixed welding projected grids when using multigrid-projection plugin.
 * Updated `/nanobars -help` command to provide only required info and links to GitHub pages: help, issues, and for discord.
 * Removed command `-cpsf` - Use `-cwsf` only to create a ModSettings.xml file locally and if you need it on a server, copy it there, modify the required settings and restart your server.
