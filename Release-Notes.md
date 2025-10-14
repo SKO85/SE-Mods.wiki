@@ -8,7 +8,7 @@
 
 ## v2.2.4 - Update 14 Oct 2025
 * Fixed the mistaken double button and missing Janitor Grind Neutrals button.
-* Fixed German translation for 'Aktivieren' and 'Deaktiveren' to shorter to fit the button size.
+* Fixed German translation for 'Aktivieren' and 'Deaktiveren' to shorter text to fit the button size.
 
 ## v2.2.3 - Update 13 Oct 2025
 * Replaced all checkboxes, except Help Others, with On-Off-Swtiches to provide more room for longer texts with translations.
