@@ -3,6 +3,9 @@
 * Check if grid value for Editable is set to false. In that case grids cannot be adjusted so Welding and Grinding is disabled for that grid.
 * Check if grid value for DestructibleBlocks is false or Immune is set to true. In any of those cases, grinding is disabled for that grid.
 
+> **NOTE**: Some server use the '**ALE PCU Transferrer**' plugin for **Torch** where the command `!protect` is available to protect a grid from welding/grinding. When that command is used, the grid has specific flags being set. In that scenario the BaR still tried to weld/grind the target grids. This update should prevent that behavior now. To be able to grind/weld stuff again on that grid, use the `!unprotect` command.
+
+
 ## v2.2.4 - Update 14 Oct 2025
 * Fixed the mistaken double button and missing Janitor Grind Neutrals button.
 * Fixed German translation for 'Aktivieren' and 'Deaktiveren' to shorter to fit the button size.
