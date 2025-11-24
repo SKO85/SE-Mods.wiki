@@ -1,3 +1,6 @@
+## v2.2.6 - Update 24 Nov 2025
+* Fixed issue for pulling components/items from Sorters, Connectors and Grinder-blocks.
+
 ## v2.2.5 - Update 14 Oct 2025
 * Check if grid is in preview mode (copy-paste/creative placements) and skip scanning those grids until placed in the world.
 * Check if grid value for Editable is set to false. In that case grids cannot be adjusted so Welding and Grinding is disabled for that grid.
