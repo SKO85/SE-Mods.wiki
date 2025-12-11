@@ -1,4 +1,4 @@
-## v2.3.1 - Update 10 Dec 2025
+## v2.3.1 - Update 11 Dec 2025
 * Fixed issue with priority lists for enabled/disabled block types.
 
 ## v2.3.0 - Update 10 Dec 2025
