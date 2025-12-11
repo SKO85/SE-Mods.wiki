@@ -1,3 +1,6 @@
+## v2.3.1 - Update 10 Dec 2025
+* Fixed issue with priority lists for enabled/disabled block types.
+
 ## v2.3.0 - Update 10 Dec 2025
 * Creative Mode is back! - The BaR will weld stuff in Creative Game mode without having components available as this was so in the original mod.
 
