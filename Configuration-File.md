@@ -46,3 +46,4 @@ Additions in the config file:
 * `ShieldCheckEnabled`: Indicator if the mod checks for the Shield-mod and if the grid or target blocks are protected by a shield. Default: `true`.
 * `DecreaseFactionReputationOnGrinding`: When enabled, it will reduce the reputation with the faction owning the grid you're grinding down. This is the same behavior as if you would grind by hand with the grinding-tool. If you wish to disable this behavior, set it to `false`. Default: `true`.
 * `DeleteBotsWhenDead`: When wolfs, spiders, etc die, their inventory will be looted. When the inventory is empty, the bodies will be removed by default. To modify this behavior, set the value to `false`. Default: `true`.
+* `DisableTickingSound `: To force disable the ticking sound for everyone you can set this option to `true`. If not set, the players will have the possibility to disable this in the terminal of the block if they want to.
