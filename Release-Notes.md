@@ -1,17 +1,23 @@
-## v2.4.1 - Update #2 19 Feb 2026
-* Set ignore priority list when grinding to be set by default on new blocks as this was the default behavior of the original mod.
+## v2.4.1 — Hotfix · 19 Feb 2026
+* **Ignore Priority List** now defaults to **enabled** on newly placed blocks, restoring the original mod's default behavior.
 
-## v2.4.0 - Update 19 Feb 2026
-* Fixed log issue crashing on when not closed properly.
-* Fixed sorting issue for farthest/nearest.
-* Added option in terminal to ignore priority order for grinding.  
+## v2.4.0 — 19 Feb 2026
+
+### Bug Fixes
+* Fixed a crash caused by the log not being closed properly on shutdown.
+* Fixed incorrect sorting behavior for **Farthest/Nearest** target modes.
+
+### New Features
+* **Ignore Priority Order (Grinding)** — New terminal option to bypass the priority list when selecting grind targets.
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/57d713f3-fea4-4fff-b509-ed48c067a012" />
 
-* Improved target scanning performance a bit to avoid further lag on servers.
-* Added terminal switch to set of ticking sound when BaR is unable to weld/grind or inventory full and such.
+* **Ticking Sound Toggle** — New terminal switch to silence the ticking sound played when BaR is unable to weld/grind (e.g. blocked action, full inventory).
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/aee2d133-a046-4734-9a76-73adb81a4f8f" />
 
-* Added config option to set `DisableTickingSound` (`true/false`) to globally disable the ticking sound for everyone all the time.
+* **`DisableTickingSound` config option** — Set to `true` to globally disable the ticking sound for all players at all times.
+
+### Performance
+* Improved target scanning efficiency to reduce lag on multiplayer servers.
 
 ## v2.3.1 - Update 11 Dec 2025
 * Fixed issue with priority lists for enabled/disabled block types. Issue: https://github.com/SKO85/SE-Mods/issues/101
