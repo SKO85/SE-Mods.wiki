@@ -1,5 +1,13 @@
 ## v2.4.2 — Hotfix #2 · 19 Feb 2026
-* Fixed issue for grinding ignoring the enabled list when other working modes are selected.
+### Bug Fixes
+
+- **Grind priority list not respected in mixed work modes**
+  The grind priority list (enabled/disabled block classes) was only correctly applied when work mode was set to *Grinding only*. In *Weld before grind*, *Grind before weld*, and *Grind if welding gets stuck* modes the priority list was ignored. Two root causes were fixed:
+  - The `isGrinding` flag was not correctly set for *Grind before weld* mode and during transporting states, causing the wrong priority handler to be used when building the block scan list.
+  - Blocks disabled in the grind priority list could still be added as grind targets via the grind color path, which was missing the priority enabled check.
+
+- **Grind order toggle leaves no option selected when switched off**
+  Switching off *Smallest grid first* or *Farthest first* left none of the three grind order options selected. Both now fall back to *Nearest first* when turned off.
 
 ## v2.4.1 — Hotfix · 19 Feb 2026
 * **Ignore Priority List** now defaults to **enabled** on newly placed blocks, restoring the original mod's default behavior.
