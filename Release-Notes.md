@@ -1,5 +1,5 @@
 ## v2.4.1 - Update #2 19 Feb 2026
-* Set ignore priority list to be set by default on new blocks as this was the default behavior of the original mod.
+* Set ignore priority list when grinding to be set by default on new blocks as this was the default behavior of the original mod.
 
 ## v2.4.0 - Update 19 Feb 2026
 * Fixed log issue crashing on when not closed properly.
