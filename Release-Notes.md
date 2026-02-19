@@ -1,3 +1,6 @@
+## v2.4.2 — Hotfix #2 · 19 Feb 2026
+* Fixed issue for grinding ignoring the enabled list when other working modes are selected.
+
 ## v2.4.1 — Hotfix · 19 Feb 2026
 * **Ignore Priority List** now defaults to **enabled** on newly placed blocks, restoring the original mod's default behavior.
 
