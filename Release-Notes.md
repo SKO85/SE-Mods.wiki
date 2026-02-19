@@ -14,7 +14,7 @@
 * **Ticking Sound Toggle** — New terminal switch to silence the ticking sound played when BaR is unable to weld/grind (e.g. blocked action, full inventory).
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/aee2d133-a046-4734-9a76-73adb81a4f8f" />
 
-* **`DisableTickingSound` config option** — Set to `true` to globally disable the ticking sound for all players at all times.
+* **`DisableTickingSound` config option** — New option available in the `ModSettings.xml` file. Set to `true` to globally disable the ticking sound for all players at all times.
 
 ### Performance
 * Improved target scanning efficiency to reduce lag on multiplayer servers.
