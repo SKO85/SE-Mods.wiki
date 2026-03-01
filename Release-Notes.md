@@ -1,3 +1,17 @@
+## v2.4.4 — 1 Mar 2026
+
+### Bug Fixes
+
+- **Performance:** Skip target block and source scanning entirely when the block is disabled.
+- **Performance:** Improved sorting of entities in range to reduce server lag.
+- **Sync:** BaR block settings now correctly persist across restarts and relogin sessions, instead of occasionally resetting to defaults.
+- **Custom Info Panel:** Removed spurious `(none)` and `(NULL)` entries shown during welding, grinding, and item collection.
+- **Welding Sort Order:** Fixed inconsistent sorting and unreliable display of missing items in the welding list.
+- **Sound Effects:** Audio for welding, grinding, and waiting now plays at the BaR block's position rather than the player's position.
+- **Welding/Idle State:** Reduced unnecessary switching between Welding and Idle states.
+  > **Known limitation:** When welding a projected grid where the first block is placed with only a single component, the block briefly enters an Idle state for 1–2 seconds while waiting to collect remaining components before resuming. Further improvement is planned.
+
+
 ## v2.4.2 — Hotfix #2 · 19 Feb 2026
 ### Bug Fixes
 
