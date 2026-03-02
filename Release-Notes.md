@@ -1,5 +1,5 @@
 # Build and Repair System Mod
-- [Release Notes v2.4.5 (2 March 2026)](https://github.com/SKO85/SE-Mods/wiki/Build-and-Repair-System---v2.4.5)
+- [Release Notes v2.4.5 (2 March 2026)](https://github.com/SKO85/SE-Mods/wiki/Build-and-Repair-System-%E2%80%90-v2.4.5)
 
 
 
